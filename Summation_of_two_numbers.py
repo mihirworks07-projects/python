@@ -1,4 +1,4 @@
-# this pprogram is is used  to find the sum of two numebers.
+# this program is i used  to find the sum of two numbers.
 a = 2   
 b = 5
 sum = a+b

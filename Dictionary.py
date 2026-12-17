@@ -23,3 +23,21 @@ students = {
 
 }
 print(students)
+#________________________________________________________________________________________________________________________________________
+#Practice the nested dictionary
+
+dict = {
+    "Name" : "Mihir",
+    "Age": "20",
+    "College Sub" : {
+        "Phy":" 87",
+        "chem":" 90",
+        "Maths":" 97",
+    },
+    "Grade" : {
+        "Phy":" A",
+        "chem":" A",
+        "Maths":" A",
+    } 
+}
+print(dict)

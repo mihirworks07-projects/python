@@ -19,3 +19,5 @@ else:
 # Topic: email check
 
 # Topic: email check
+
+# Topic: check password strength

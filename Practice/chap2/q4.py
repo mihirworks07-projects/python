@@ -12,3 +12,5 @@ elif letter in vovels :
 else:
     print("The entered letter is an consonant")
 # Topic: password strength
+
+# Topic: password strength

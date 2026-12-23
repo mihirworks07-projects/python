@@ -9,3 +9,4 @@ if len(username)>= 5 and  " " not in username:
     print("Ther user name is accepted: ")
 else:
     print("The username is Rejected")
+# Topic: vowel or consonant

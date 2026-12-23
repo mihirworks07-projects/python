@@ -14,3 +14,4 @@ elif(len(password)<=9):
     print("password is Medium")
 else:
     print("password is strong")
+# Topic: email check

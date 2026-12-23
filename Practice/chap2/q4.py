@@ -16,3 +16,5 @@ else:
 # Topic: password strength
 
 # Topic: password strength
+
+# Topic: vowel or consonant

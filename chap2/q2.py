@@ -9,3 +9,4 @@ if word[0] == word[-1] :
     print("the woard are same ")
 else:
     print("the words are not same")
+# Topic: first and last letter

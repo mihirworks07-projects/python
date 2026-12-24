@@ -6,7 +6,6 @@ its last three letters and the word reversed."""
 
 
 word = input("Enter any word: ")
-word = word.lower()
 if len(word)<3 :
     print("word is less then three:")
 else :
